@@ -1,18 +1,6 @@
 ---
-const base = import.meta.env.BASE_URL;
-const links = [
-  { label: 'Portfólio', detail: 'Arte, VJ, vídeo, áudio e tecnologia criativa', url: base, local: true },
-  { label: 'Shows, projetos e contato', detail: 'Contratações e colaborações', url: `${base}#contact`, local: true },
-  { label: 'YouTube', detail: 'Videoclipes, videoarte e experimentos', url: 'https://www.youtube.com/@riegulate6276' },
-  { label: 'Spotify · Riegulate', detail: 'Música solo e produção eletrônica', url: 'https://open.spotify.com/artist/4Dfa9mVsHeAwyVZfLgiAt8' },
-  { label: 'RIEG', detail: 'Banda · música, filmes e jogos', url: `${base}rieg/`, local: true },
-  { label: 'Behance', detail: 'Trabalhos visuais', url: 'https://www.behance.net/between2d' },
-  { label: 'Massa Demais', detail: 'Loja de camisetas e arte', url: 'https://riegulate.lojavirtualnuvem.com.br/' },
-  { label: 'SoundCloud', detail: 'Música e acervo', url: 'https://soundcloud.com/riegulate' },
-  { label: 'LinkedIn', detail: 'Perfil profissional', url: 'https://www.linkedin.com/in/riegulate/' },
-  { label: 'Instagram', detail: '@riegriegrieg', url: 'https://www.instagram.com/riegriegrieg/' },
-];
 import '../../styles/bio-links.css';
+const base = import.meta.env.BASE_URL;
 ---
 <!doctype html>
 <html lang="pt-BR">
@@ -36,12 +24,16 @@ import '../../styles/bio-links.css';
       <p>Artista audiovisual, músico, VJ e desenvolvedor criativo.<br />João Pessoa, Brasil.</p>
     </header>
     <nav class="links" aria-label="Portfólio, música, redes e contato">
-      {links.map((link) => (
-        <a class="link" href={link.url} target={link.local ? undefined : '_blank'} rel={link.local ? undefined : 'noopener noreferrer'}>
-          <span><strong>{link.label}</strong><small>{link.detail}</small></span>
-          <span aria-hidden="true">↗</span>
-        </a>
-      ))}
+      <a class="link" href={base}><span><strong>Portfólio</strong><small>Arte, VJ, vídeo, áudio e tecnologia criativa</small></span><span aria-hidden="true">↗</span></a>
+      <a class="link" href={`${base}#contact`}><span><strong>Shows, projetos e contato</strong><small>Contratações e colaborações</small></span><span aria-hidden="true">↗</span></a>
+      <a class="link" href="https://www.youtube.com/@riegulate6276" target="_blank" rel="noopener noreferrer"><span><strong>YouTube</strong><small>Videoclipes, videoarte e experimentos</small></span><span aria-hidden="true">↗</span></a>
+      <a class="link" href="https://open.spotify.com/artist/4Dfa9mVsHeAwyVZfLgiAt8" target="_blank" rel="noopener noreferrer"><span><strong>Spotify · Riegulate</strong><small>Música solo e produção eletrônica</small></span><span aria-hidden="true">↗</span></a>
+      <a class="link" href={`${base}rieg/`}><span><strong>RIEG</strong><small>Banda · música, filmes e jogos</small></span><span aria-hidden="true">↗</span></a>
+      <a class="link" href="https://www.behance.net/between2d" target="_blank" rel="noopener noreferrer"><span><strong>Behance</strong><small>Trabalhos visuais</small></span><span aria-hidden="true">↗</span></a>
+      <a class="link" href="https://riegulate.lojavirtualnuvem.com.br/" target="_blank" rel="noopener noreferrer"><span><strong>Massa Demais</strong><small>Loja de camisetas e arte</small></span><span aria-hidden="true">↗</span></a>
+      <a class="link" href="https://soundcloud.com/riegulate" target="_blank" rel="noopener noreferrer"><span><strong>SoundCloud</strong><small>Música e acervo</small></span><span aria-hidden="true">↗</span></a>
+      <a class="link" href="https://www.linkedin.com/in/riegulate/" target="_blank" rel="noopener noreferrer"><span><strong>LinkedIn</strong><small>Perfil profissional</small></span><span aria-hidden="true">↗</span></a>
+      <a class="link" href="https://www.instagram.com/riegriegrieg/" target="_blank" rel="noopener noreferrer"><span><strong>Instagram</strong><small>@riegriegrieg</small></span><span aria-hidden="true">↗</span></a>
     </nav>
     <footer class="quick-footer">
       <a href="mailto:riegulate@gmail.com">E-mail</a>
