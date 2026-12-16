@@ -1,16 +1,6 @@
 ---
-const base = import.meta.env.BASE_URL;
 import '../../styles/bio-links.css';
-const links = [
-  { label: 'Spotify', detail: 'Discografia', url: 'https://open.spotify.com/artist/5v63OVu8c74o9TDlzsDNuk' },
-  { label: 'Bandcamp', detail: 'Álbuns e lançamentos', url: 'https://rieg.bandcamp.com/' },
-  { label: 'YouTube', detail: 'Videoclipes e apresentações', url: 'https://www.youtube.com/channel/UCqaPXR8vQwMTTHQy2XGw-hA' },
-  { label: '12:00', detail: 'Álbum visual · filme completo', url: 'https://www.youtube.com/watch?v=fYP4wZm39Jg' },
-  { label: 'Nomad Soul Zero', detail: 'Jogue o álbum-game no itch.io', url: 'https://omgwtf.itch.io/nomad-soul-zero' },
-  { label: 'Nomad Soul Zero', detail: 'Ouça o EP no Apple Music', url: 'https://music.apple.com/br/album/nomad-soul-zero-ep/1596146710' },
-  { label: 'SoundCloud', detail: 'Música e acervo', url: 'https://soundcloud.com/rieg' },
-  { label: 'Instagram', detail: '@rieg.fm', url: 'https://www.instagram.com/rieg.fm/' },
-];
+const base = import.meta.env.BASE_URL;
 ---
 <!doctype html>
 <html lang="pt-BR">
@@ -34,12 +24,14 @@ const links = [
       <p>Trip-hop, art-pop, rock experimental e música eletrônica.<br />João Pessoa, Brasil.</p>
     </header>
     <nav class="links" aria-label="Música, filmes, jogos e redes">
-      {links.map((link) => (
-        <a class="link" href={link.url} target="_blank" rel="noopener noreferrer">
-          <span><strong>{link.label}</strong><small>{link.detail}</small></span>
-          <span aria-hidden="true">↗</span>
-        </a>
-      ))}
+      <a class="link" href="https://open.spotify.com/artist/5v63OVu8c74o9TDlzsDNuk" target="_blank" rel="noopener noreferrer"><span><strong>Spotify</strong><small>Discografia</small></span><span aria-hidden="true">↗</span></a>
+      <a class="link" href="https://rieg.bandcamp.com/" target="_blank" rel="noopener noreferrer"><span><strong>Bandcamp</strong><small>Álbuns e lançamentos</small></span><span aria-hidden="true">↗</span></a>
+      <a class="link" href="https://www.youtube.com/channel/UCqaPXR8vQwMTTHQy2XGw-hA" target="_blank" rel="noopener noreferrer"><span><strong>YouTube</strong><small>Videoclipes e apresentações</small></span><span aria-hidden="true">↗</span></a>
+      <a class="link" href="https://www.youtube.com/watch?v=fYP4wZm39Jg" target="_blank" rel="noopener noreferrer"><span><strong>12:00</strong><small>Álbum visual · filme completo</small></span><span aria-hidden="true">↗</span></a>
+      <a class="link" href="https://omgwtf.itch.io/nomad-soul-zero" target="_blank" rel="noopener noreferrer"><span><strong>Nomad Soul Zero</strong><small>Jogue o álbum-game no itch.io</small></span><span aria-hidden="true">↗</span></a>
+      <a class="link" href="https://music.apple.com/br/album/nomad-soul-zero-ep/1596146710" target="_blank" rel="noopener noreferrer"><span><strong>Nomad Soul Zero</strong><small>Ouça o EP no Apple Music</small></span><span aria-hidden="true">↗</span></a>
+      <a class="link" href="https://soundcloud.com/rieg" target="_blank" rel="noopener noreferrer"><span><strong>SoundCloud</strong><small>Música e acervo</small></span><span aria-hidden="true">↗</span></a>
+      <a class="link" href="https://www.instagram.com/rieg.fm/" target="_blank" rel="noopener noreferrer"><span><strong>Instagram</strong><small>@rieg.fm</small></span><span aria-hidden="true">↗</span></a>
     </nav>
     <footer class="quick-footer">
       <a href={`${base}#contact`}>Shows e contato</a>
