@@ -1,0 +1,52 @@
+---
+const base = import.meta.env.BASE_URL;
+const links = [
+  { label: 'Portfólio', detail: 'Arte, VJ, vídeo, áudio e tecnologia criativa', url: base, local: true },
+  { label: 'Shows, projetos e contato', detail: 'Contratações e colaborações', url: `${base}#contact`, local: true },
+  { label: 'YouTube', detail: 'Videoclipes, videoarte e experimentos', url: 'https://www.youtube.com/@riegulate6276' },
+  { label: 'Spotify · Riegulate', detail: 'Música solo e produção eletrônica', url: 'https://open.spotify.com/artist/4Dfa9mVsHeAwyVZfLgiAt8' },
+  { label: 'RIEG', detail: 'Banda · música, filmes e jogos', url: `${base}rieg/`, local: true },
+  { label: 'Behance', detail: 'Trabalhos visuais', url: 'https://www.behance.net/between2d' },
+  { label: 'Massa Demais', detail: 'Loja de camisetas e arte', url: 'https://riegulate.lojavirtualnuvem.com.br/' },
+  { label: 'SoundCloud', detail: 'Música e acervo', url: 'https://soundcloud.com/riegulate' },
+  { label: 'LinkedIn', detail: 'Perfil profissional', url: 'https://www.linkedin.com/in/riegulate/' },
+  { label: 'Instagram', detail: '@riegriegrieg', url: 'https://www.instagram.com/riegriegrieg/' },
+];
+import '../../styles/bio-links.css';
+---
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Rieg Rodig / riegulate. Músico, artista audiovisual, VJ e desenvolvedor criativo em João Pessoa. Portfólio, música e contato." />
+  <meta name="theme-color" content="#0b0b11" />
+  <meta property="og:title" content="Rieg Rodig | links" />
+  <meta property="og:description" content="Arte, música, vídeo, VJ e código. Portfólio e contato." />
+  <meta property="og:image" content="https://between2d.github.io/littlelink/assets/artist-avatar.webp" />
+  <title>Rieg Rodig | links</title>
+  <link rel="icon" href={`${base}favicon.svg`} type="image/svg+xml" />
+</head>
+<body>
+  <main class="bio-page">
+    <header class="identity">
+      <img class="avatar" src={`${base}assets/artist-avatar.webp`} alt="Retrato de Rieg Rodig com projeções azuis" width="384" height="384" />
+      <h1>Rieg Rodig</h1>
+      <a class="handle" href="https://www.instagram.com/riegriegrieg/" target="_blank" rel="noopener noreferrer">@riegriegrieg</a>
+      <p>Artista audiovisual, músico, VJ e desenvolvedor criativo.<br />João Pessoa, Brasil.</p>
+    </header>
+    <nav class="links" aria-label="Portfólio, música, redes e contato">
+      {links.map((link) => (
+        <a class="link" href={link.url} target={link.local ? undefined : '_blank'} rel={link.local ? undefined : 'noopener noreferrer'}>
+          <span><strong>{link.label}</strong><small>{link.detail}</small></span>
+          <span aria-hidden="true">↗</span>
+        </a>
+      ))}
+    </nav>
+    <footer class="quick-footer">
+      <a href="mailto:riegulate@gmail.com">E-mail</a>
+      <a href="https://wa.me/5583988788180" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+    </footer>
+  </main>
+</body>
+</html>

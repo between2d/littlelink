@@ -12,6 +12,13 @@ Site estático em **Astro**, com fundo em **Three.js** e detalhes gráficos em *
 - `public/site.js`: filtros combinados, query string, Three.js e p5.js.
 - `src/styles/portfolio.css`: estilos do portfólio e mobile.
 
+## Links na bio
+
+- `src/pages/links/index.astro`: página compacta de links do artista, adequada para @riegriegrieg.
+- `src/pages/rieg/index.astro`: página oficial de links da banda RIEG, adequada para @rieg.fm.
+- `src/styles/bio-links.css`: estilos compartilhados das páginas de links.
+- URLs públicas: `https://between2d.github.io/littlelink/links/` e `https://between2d.github.io/littlelink/rieg/`.
+
 ## Filtros
 
 Os botões de **Arte, Vídeo, Desenvolvimento, Aulas e Áudio** permitem selecionar uma área.

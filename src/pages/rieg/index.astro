@@ -1,5 +1,6 @@
 ---
 const base = import.meta.env.BASE_URL;
+import '../../styles/bio-links.css';
 const links = [
   { label: 'Spotify', detail: 'Discografia', url: 'https://open.spotify.com/artist/5v63OVu8c74o9TDlzsDNuk' },
   { label: 'Bandcamp', detail: 'Álbuns e lançamentos', url: 'https://rieg.bandcamp.com/' },
@@ -25,17 +26,14 @@ const links = [
   <link rel="icon" href={`${base}favicon.svg`} type="image/svg+xml" />
 </head>
 <body>
-  <main>
-    <header>
-      <a class="back" href={base}>← Portfólio de Rieg Rodig</a>
-      <figure>
-        <img src={`${base}assets/work/rieg-live-archive.jpg`} alt="RIEG em apresentação ao vivo, com projeção do nome da banda" width="960" height="640" />
-        <figcaption>Foto: Rafael Passos</figcaption>
-      </figure>
+  <main class="bio-page">
+    <header class="identity">
+      <img class="avatar" src={`${base}assets/band-avatar.webp`} alt="Emblema psicodélico da banda RIEG" width="384" height="384" />
       <h1>RIEG</h1>
-      <p class="intro">Trip-hop, art-pop, rock experimental e música eletrônica. De João Pessoa, Paraíba, para o mundo.</p>
+      <a class="handle" href="https://www.instagram.com/rieg.fm/" target="_blank" rel="noopener noreferrer">@rieg.fm</a>
+      <p>Trip-hop, art-pop, rock experimental e música eletrônica.<br />João Pessoa, Brasil.</p>
     </header>
-    <nav aria-label="Música, filmes, jogos e redes">
+    <nav class="links" aria-label="Música, filmes, jogos e redes">
       {links.map((link) => (
         <a class="link" href={link.url} target="_blank" rel="noopener noreferrer">
           <span><strong>{link.label}</strong><small>{link.detail}</small></span>
@@ -43,29 +41,10 @@ const links = [
         </a>
       ))}
     </nav>
-    <footer>
+    <footer class="quick-footer">
       <a href={`${base}#contact`}>Shows e contato</a>
-      <a href="https://www.instagram.com/riegriegrieg/" target="_blank" rel="noopener noreferrer">@riegriegrieg</a>
+      <a href={`${base}links/`}>Rieg Rodig / riegulate</a>
     </footer>
   </main>
 </body>
 </html>
-<style>
-  :global(*) { box-sizing: border-box; }
-  :global(body) { margin: 0; background: #0b0b11; color: #f4f2fb; font-family: system-ui, sans-serif; }
-  main { width: min(100% - 2rem, 39rem); margin: 0 auto; padding: 1.5rem 0 3rem; }
-  a { color: inherit; }
-  .back { color: #b6b2c8; font-size: .85rem; text-decoration: none; display: inline-block; margin-bottom: 1rem; }
-  figure { margin: 0; position: relative; }
-  img { display: block; width: 100%; height: auto; border-radius: .65rem; }
-  figcaption { margin-top: .35rem; font-size: .72rem; color: #b6b2c8; text-align: right; }
-  h1 { font-size: clamp(3.5rem, 15vw, 7rem); letter-spacing: -.075em; line-height: .85; margin: 1rem 0 .65rem; }
-  .intro { max-width: 34rem; font-size: 1.02rem; color: #d2cedd; line-height: 1.55; margin: 0 0 1.5rem; }
-  nav { display: grid; gap: .6rem; }
-  .link { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: 4.1rem; padding: .85rem 1rem; background: #161522; border: 1px solid #35314b; border-radius: .55rem; text-decoration: none; transition: border-color .15s, background .15s; }
-  .link small { display: block; color: #b6b2c8; margin-top: .2rem; }
-  .link > span:last-child { color: #d5ff3f; font-size: 1.3rem; }
-  .link:hover, .link:focus-visible { background: #24213a; border-color: #d5ff3f; outline: none; }
-  .link:first-child { background: #22301d; border-color: #829c59; }
-  footer { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 1rem; font-size: .85rem; padding-top: 1.5rem; color: #b6b2c8; }
-</style>

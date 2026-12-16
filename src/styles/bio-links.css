@@ -1,0 +1,17 @@
+* { box-sizing: border-box; }
+body { margin: 0; background: #0b0b11; color: #f4f2fb; font-family: system-ui, sans-serif; }
+.bio-page { width: min(100% - 2rem, 33rem); margin: 0 auto; padding: 2rem 0 3rem; }
+a { color: inherit; }
+.identity { text-align: center; margin-bottom: 1.55rem; }
+.avatar { display: block; width: 7.25rem; height: 7.25rem; object-fit: cover; border-radius: 50%; margin: 0 auto .8rem; border: 2px solid #746aa4; }
+.identity h1 { font-size: clamp(2rem, 8vw, 3.2rem); letter-spacing: -.055em; line-height: 1; margin: .35rem 0 .4rem; }
+.identity .handle { text-decoration: none; font-size: .9rem; color: #b6a5ff; }
+.identity p { margin: .75rem 0 0; color: #d2cedd; line-height: 1.55; font-size: 1rem; }
+.links { display: grid; gap: .6rem; }
+.links .link { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: 3.8rem; padding: .75rem 1rem; background: #161522; border: 1px solid #35314b; border-radius: .55rem; text-decoration: none; transition: border-color .15s, background .15s; }
+.links .link small { display: block; color: #b6b2c8; margin-top: .2rem; }
+.links .link > span:last-child { color: #d5ff3f; font-size: 1.3rem; }
+.links .link:hover, .links .link:focus-visible { background: #24213a; border-color: #d5ff3f; outline: 2px solid #d5ff3f; outline-offset: 2px; }
+.links .link:first-child { background: #22301d; border-color: #829c59; }
+.quick-footer { display: flex; justify-content: center; flex-wrap: wrap; gap: 1.25rem; font-size: .88rem; padding-top: 1.5rem; color: #b6b2c8; }
+@media (prefers-reduced-motion: reduce) { .links .link { transition: none; } }
